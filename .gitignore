@@ -1,0 +1,12 @@
+# austinhall-hub41 local ignores (b5b2e3)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
+.ruff_cache/
